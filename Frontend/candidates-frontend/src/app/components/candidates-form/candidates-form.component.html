@@ -1,0 +1,49 @@
+<form [formGroup]="form" #formDirective="ngForm" (ngSubmit)="submit()" class="form">
+  <div class="form-box">
+    <mat-form-field appearance="outline" class="full">
+      <mat-label>Name</mat-label>
+      <input matInput formControlName="name" />
+      <div *ngIf="name.invalid && (name.dirty || name.touched)" class="error">
+        Name is required
+      </div>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full">
+      <mat-label>Surname</mat-label>
+      <input matInput formControlName="surname" />
+      <div *ngIf="surname.invalid && (surname.dirty || surname.touched)" class="error">
+        Surname is required
+      </div>
+    </mat-form-field>
+
+    <div class="file-row">
+      <button
+        mat-flat-button
+        color="primary"
+        type="button"
+        (click)="fileInput.click()"
+      >
+      {{ 'BUTTON.CHOOSE_EXCEL_FILE' | translate }}
+      </button>
+    
+      <span *ngIf="file" class="file-name">{{ file.name }}</span>
+    
+      <input
+        id="file"
+        type="file"
+        (change)="onFile($event)"
+        accept=".xlsx,.xls,.csv"
+        #fileInput
+        style="display:none"
+      />
+    
+      <div *ngIf="fileError" class="error">{{ fileError }}</div>
+    </div>
+
+    <div class="actions">
+      <button mat-flat-button color="primary" [disabled]="form.invalid || !file || loading">
+        {{ loading ? 'Uploading...' : 'Upload candidate' }}
+      </button>
+    </div>
+  </div>
+</form>

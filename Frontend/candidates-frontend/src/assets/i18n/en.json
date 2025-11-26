@@ -1,0 +1,36 @@
+{
+    "HOME": {
+      "TITLE": "Candidates uploader by David Fernandez Gonzalez"
+    },
+    "BUTTON": {
+      "SAVE": "Save",
+      "CANCEL": "Cancel",
+      "CLEAR_TABLE": "Clear table",
+      "UPLOAD_CANDIDATE": "Upload candidate",
+      "CHOOSE_EXCEL_FILE": "Choose Excel File",
+      "LOADING_STATUS": "Loading...",
+      "UPLOADING_STATUS": "Uploading..."
+    },
+    "FORM": {
+      "NAME": "Name",
+      "SURNAME": "Surname",
+      "NAME_REQUIRED": "Name is required",
+      "SURNAME_REQUIRED": "Surname is required",
+      "FILE": "File",
+      "FILE_TYPE": "File type",
+      "FILE_TYPE_XLSX": "XLSX",
+      "FILE_TYPE_XLS": "XLS",
+      "FILE_TYPE_CSV": "CSV"
+    },
+    "TABLE": {
+      "NAME": "Name",
+      "SURNAME": "Surname",
+      "SENIORITY": "Seniority",
+      "YEARS": "Years",
+      "AVAILABILITY": "Availability",
+      "ACTIONS": "Actions",
+      "YES": "Yes",
+      "NO": "No",
+      "NO_CANDIDATES": "No candidates loaded."
+    }
+  }
